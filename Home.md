@@ -1,0 +1,25 @@
+Welcome to the emittance-scanner-daq wiki!
+
+### Running
+
+I would recommend creating a Python Virtual Environment. The code works with Python 3, and is untested with Python 2. Once inside the virtual environment, do:
+
+```
+pip install numpy scipy matplotlib PyQt5 pyqtgraph
+```
+
+If using Windows Subsystem for Linux (WSL), you will need to install an X-server, and add the following line to your .bashrc file:
+
+```
+export DISPLAY=:0
+```
+
+#### Ubuntu < 18.04 Note
+
+The version of PyQt in the Ubuntu repository seems to work better than the version from PyPI on some Ubuntu versions. If you are receiving syntax errors relating to signals and slots, try:
+
+```
+sudo apt install pyqt5-dev
+```
+
+This installs PyQt5 system-wide. To use this version with your virtual environment, create a symbolic link between the system PyQt5 folder and the virtual environment's library folder. You will also need to create a symbolic link between the sip*.so file and the virtual environment's library folder.
