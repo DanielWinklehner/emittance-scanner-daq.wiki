@@ -8,6 +8,8 @@ I would recommend creating a [Python Virtual Environment](https://virtualenvwrap
 pip install numpy scipy matplotlib PyQt5 pyqtgraph
 ```
 
+You may also have to install separate packages to be used as the Qt backend. If a backend is not automatically found for Qt, it will throw an error and tell you which packages must be installed (through ```apt``` or a different package manager).
+
 If using Windows Subsystem for Linux (WSL), you will need to install an X-server like [Xming](https://sourceforge.net/projects/xming/) or [Vcxsrv](https://sourceforge.net/projects/vcxsrv/), and add the following line to your .bashrc file:
 
 ```
