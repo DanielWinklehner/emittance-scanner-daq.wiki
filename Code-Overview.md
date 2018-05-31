@@ -65,5 +65,3 @@ To change the output format, start by looking at how the data array is created i
 The data is filled in the ```Daq```'s ```scan``` method.
 
 Scan data access is done by using the column names. I.e. ```data[0]['pos']``` will select the first row of the data array, and the value in the 'pos' (position) column. Again, at various places in the code, it is expected that the scan's position and voltage columns are initialized properly, even though the current column may be ```nan```.
-
-### 
